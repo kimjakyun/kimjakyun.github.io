@@ -107,6 +107,7 @@
       .hero h1 { font-size: 30px; }
       .hero p { font-size: 16px; }
       .section-title { font-size: 24px; }
+      .area-grid { grid-template-columns: 1fr 1fr 1fr; }
     }
     .footer p { margin-bottom: 6px; }
     .care-box { background:#f4f9fd; border:1px solid #cfe3f5; border-radius:12px; padding:18px 16px; box-shadow:0 2px 8px rgba(2,132,199,0.05); }
@@ -118,6 +119,13 @@
     .care-list li::before { content:"·"; position:absolute; left:4px; color:#1b5f9c; font-weight:800; }
     .care-list b { color:#0f2f52; }
     .care-btn { display:block; background:#0f2f52; color:#ffffff; text-align:center; font-weight:800; font-size:15px; padding:15px 12px; border-radius:10px; text-decoration:none; box-shadow:0 6px 16px rgba(14,47,82,0.18); }
+    .area-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .area-card { display:block; background:#f0f9ff; border:1px solid #bae6fd; border-radius:12px; padding:14px; text-decoration:none; color:#0f172a; box-shadow:0 2px 8px rgba(2,132,199,0.05); }
+    .area-badge { display:inline-block; font-size:11px; font-weight:700; color:#0369a1; background:#e0f2fe; border-radius:999px; padding:2px 8px; margin-bottom:6px; }
+    .area-name { display:block; font-size:15px; font-weight:800; color:#0369a1; margin-bottom:4px; }
+    .area-desc { display:block; font-size:12px; color:#475569; line-height:1.5; }
+    .area-hub-link { display:block; background:#0f2f52; color:#ffffff; text-decoration:none; font-weight:800; font-size:14px; text-align:center; padding:13px 12px; border-radius:10px; margin-top:10px; box-shadow:0 4px 12px rgba(14,47,82,0.15); }
+    .area-hub-link small { display:block; font-weight:600; font-size:11.5px; color:#cbd5e1; margin-top:2px; }
     .footer a { color:#cbd5e1; text-decoration:underline; }
   </style>
 </head>
@@ -246,6 +254,45 @@
       <strong>대전 전지역(유성·서구·중구·동구·대덕구) & 세종특별자치시 전지역</strong><br>
       당일 및 주말 출장 예약 가능 (하루 최대 4가구 제한)
     </div>
+  </section>
+
+  <section class="section" id="areas" style="background:#ffffff;">
+    <h2 class="section-title">대전·세종 주요 출장 동네</h2>
+    <p class="section-sub">동네별 에어컨청소 안내 — 가정집 냉방기 전용 · 100bar 분해세척 · 하루 4곳 한정</p>
+    <div class="area-grid">
+      <a class="area-card" href="area/doan.html">
+        <span class="area-badge">대전 서구</span>
+        <span class="area-name">도안동 에어컨청소</span>
+        <span class="area-desc">도안신도시 · 도안18단지 · 트리풀시티</span>
+      </a>
+      <a class="area-card" href="area/dunsan.html">
+        <span class="area-badge">대전 서구</span>
+        <span class="area-name">둔산동 에어컨청소</span>
+        <span class="area-desc">샘머리2단지 · 크로바 · 수정타운</span>
+      </a>
+      <a class="area-card" href="area/gwanjeo.html">
+        <span class="area-badge">대전 서구</span>
+        <span class="area-name">관저동 에어컨청소</span>
+        <span class="area-desc">관저 푸르지오 · 구봉마을 · 원앙마을</span>
+      </a>
+      <a class="area-card" href="area/goun.html">
+        <span class="area-badge">세종특별자치시</span>
+        <span class="area-name">고운동 에어컨청소</span>
+        <span class="area-desc">가락마을 1~22단지</span>
+      </a>
+      <a class="area-card" href="area/jongchon.html">
+        <span class="area-badge">세종특별자치시</span>
+        <span class="area-name">종촌동 에어컨청소</span>
+        <span class="area-desc">가재마을 1~12단지</span>
+      </a>
+      <a class="area-card" href="area/dajeong.html">
+        <span class="area-badge">세종특별자치시</span>
+        <span class="area-name">다정동 에어컨청소</span>
+        <span class="area-desc">가온마을 1~12단지</span>
+      </a>
+    </div>
+    <a class="area-hub-link" href="area/daejeon.html">대전 5개 구 출장 권역 전체 보기<small>유성구 · 서구 · 중구 · 동구 · 대덕구</small></a>
+    <a class="area-hub-link" href="area/sejong.html">세종 1~6생활권·조치원읍 출장 권역 전체 보기<small>행복도시 1~6생활권 · 조치원읍·면</small></a>
   </section>
 
   <footer class="footer">
